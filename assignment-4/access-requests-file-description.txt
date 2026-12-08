@@ -1,0 +1,9 @@
+Access requests file description.
+
+---------------------------
+Each line in these files is an access request. Each access request has the form <sub_id>,<res_id>,<a>, which specifies that the subject with <sub_id> is trying to perform the action <a> on the resource with <res_id>.
+
+Example:
+csStu2,cs602gradebook,addScore
+
+You can also manually create an access request by choosing a user, a resource, and an action from the sets of users, resources, and actions, respectively. Note that these sets are not specified explicitly. They are implicitly defined as the sets containing the users, resources, ... that are mentioned in the input policy file.
